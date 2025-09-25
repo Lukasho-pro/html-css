@@ -1,0 +1,40 @@
+*{
+
+}
+
+
+header{
+    flex-flow: row wrap;
+    background:#05357c ;
+    color: #fff;
+    text-align: center;
+    box-shadow: inset 3px 3px #f107b7;
+    border-radius:10PX 0PX;
+    text-transform: capitalize;
+}
+
+nav{
+ text-align: justify;
+}
+
+
+nav a{
+    color: #fff;
+   
+    text-decoration: none;
+}
+.ball{
+    height:100px;
+    width: 100px;
+    background: rgba(4, 24, 114, 0.979);
+    margin: 10%;
+    border-radius: 50%;
+}
+
+h2{
+    text-align: center;
+    border: 20px solid black;
+    border-image-source: url(Untitled.png);
+    border-image-slice: 25;
+    border-image-repeat: repeat;
+}

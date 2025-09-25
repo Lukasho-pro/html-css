@@ -1,0 +1,38 @@
+
+@import url('https://fonts.googleapis.com/css3?family=Lobster&family=Manufacturing+Consent&family=Pacifico&family=Permanent+Marker&family=Tulpen+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lobster&family=Manufacturing+Consent&family=Pacifico&family=Permanent+Marker&family=Tulpen+One&display=swap');
+@font-face {
+    font-family: 'let';
+    src: url(Schkorycza.otf);
+}
+@font-face {
+    font-family: 'love';
+    src: url(Androgyne_TB.otf);
+}
+*{
+    font-family:jokerman;
+
+ /* height: 100%;*/
+}
+
+main{
+    
+    width: 60%;
+    padding: 2rem;
+    margin:auto;
+    box-shadow: 4px 4px 5px rgb(104, 3, 3);
+}
+h1{
+    font-family:let;
+   
+    text-align: center;
+    text-shadow: 2px 3px 4px rgba(7, 192, 7, 0.815);
+}
+p{
+   
+    
+    font-family:love;
+    
+    text-indent:15px;
+}
